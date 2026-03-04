@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario</title>
+</head>
+<body style="max-width: 800px; margin: 0 auto; padding: 20px;">
+
+    <header>
+        <h1>Universidad Nacional Autónoma de México</h1>
+        <h2>Facultad de Estudios Superiores</h2>
+        <h2>Plantel Aragón</h2>
+        <h3>Formulario</h2>
+    </header>
+        
+    <form style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px; padding:20px;">
+        <div style="display: flex; flex-direction: column; gap: 4px;">
+            <label>Nombre:</label>
+            <input
+                type="text"
+                placeholder="Nombre"
+                pattern="[A-Za-zÁÉÍÓÚáéíóúÑñ ]{3,30}"
+                title="Está mal"
+            required>
+        </div>
+
+        <div style="display: flex; flex-direction: column; gap: 4px;">
+            <label>Fecha de Nacimiento:</label>
+            <input
+                type="text"
+                placeholder="mm/dd/aa"
+                pattern="^(0[1-9]|1[0-2])\/(0[1-9]|[12][0-9]|3[01])\/[0-9]{2}$"
+                title="Ingresa bien el campo"
+            required>
+        </div>
+        
+        <div style="display: flex; flex-direction: column; gap: 4px;">
+            <label>Celular:</label>
+            <input
+                type="text"
+                placeholder="5612345678"
+                pattern="^[0-9]{10}$"
+                title="Escribe 10 dígitos"
+            required>
+        </div>
+        
+        <div style="display: flex; flex-direction: column; gap: 4px;">
+            <label>No. Cuenta:</label>
+            <input 
+                type="text"
+                placeholder="321123456"
+                pattern="^[0-9]{9}$"
+                title="Digita número de cuenta"
+            required>
+        </div> 
+            
+        <div style="display: flex; flex-direction: column; gap: 4px;">
+            <label>Correo:</label>
+            <input 
+                type="text"
+                placeholder="holamundo@gmail.com"
+                pattern="^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}$"
+                title="correo@dominio.com"
+            required>
+        </div>
+
+        <div style="display: flex; flex-direction: column; gap: 4px;">
+            <label>Dirección:</label>
+            <input 
+                type="text"
+                placeholder="Calle, 1234"
+                pattern="^[A-Za-zÁÉÍÓÚáéíóúÑñ\s]+,\s[0-9]{4}$"
+                title="Coloca tu calle y número"
+            required>
+        </div>
+
+        <div style="display: flex; flex-direction: column; gap: 4px;">
+            <label>CURP:</label>
+            <input 
+                type="text"
+                placeholder="CURP"
+                pattern="^[A-Z]{4}[0-9]{6}[HM][A-Z]{5}[A-Z0-9][0-9]$"
+                title="Escribe los 1 dígitos de tu CURP"
+            required>
+        </div>
+
+        <div style="display: flex; flex-direction: column; gap: 4px;">
+            <label>T. Sangre:</label>
+            <input 
+                type="text"
+                placeholder="A+"
+                pattern="^[A|B|O|AB][+-]$"
+                title="Ingresa tu Tipo de Sangre"
+            required>
+        </div>
+
+        <div style="display: flex; flex-direction: column; gap: 4px;">
+            <label>Género:</label>
+            <input 
+                type="text"
+                placeholder="1(Masculino) 0(Femenino)"
+                pattern="^[01]$"
+                title="Ingresa 1 para masculino o 0 para femenino"
+            required>
+        </div>
+    
+        <div style="display: flex; flex-direction: column; gap: 4px;">
+            <label>Edad:</label>
+            <input 
+                type="text"
+                placeholder="Edad"
+                pattern="^(1[89]|[2-9][0-9])$"
+                title="Solo mayores de edad"
+            required>
+        </div>
+
+        <div style="display: flex; flex-direction: column; gap: 4px;">
+            <label>IPv6:</label>
+            <input 
+                type="text"
+                placeholder="Protocolo de Internet v6"
+                pattern="^([0-9a-fA-F]{1,4}:){7}[0-9a-fA-F]{1,4}$"
+                title="Ingresa correctamente los 8 grupos de 4 dígitos hexadecimales"
+            required>
+        </div>
+
+       <div style="display: flex; flex-direction: column; gap: 4px;">
+            <label>T. Credito</label>
+            <input 
+                type="text"
+                placeholder="Tarjeta de crédito"
+                pattern="^(4[0-9]{12}(?:[0-9]{3})?|5[1-5][0-9]{14})$"
+                title="Solo aceptamos Visa o MasterCard"
+            required>
+       </div>
+        
+       <div style="grid-column: span 2; text-align: center;">
+        <button type="submit">Enviar</button>
+       </div>
+        
+    </form>
+
+    <footer>
+        <p>Integrantes:</p>
+        <p>Rodríguez Barrera Valeria Vianey</p>
+        <p>Villanueva Campos Iam Alberto</p>
+    </footer>
+
+</body>
+</html>
